@@ -47,24 +47,28 @@ Target Variable:
 
 ## Model Performance Comparison
 
-ML Model	Accuracy	AUC	Precision	Recall	F1 Score	MCC
-Logistic Regression	0.9214	0.9934	0.9222	0.9214	0.9216	0.905
-Decision Tree	0.892	0.9334	0.8917	0.892	0.8916	0.8696
-K-Nearest Neighbors (KNN)	0.9166	0.9812	0.9174	0.9166	0.9168	0.8992
-Naive Bayes	0.7639	0.9644	0.7654	0.7639	0.7615	0.7154
-Random Forest	0.9203	0.9915	0.9205	0.9203	0.9203	0.9036
+## Model Performance Comparison
+
+| ML Model | Accuracy | AUC | Precision | Recall | F1 Score | MCC |
+|----------|---------:|----:|----------:|-------:|---------:|----:|
+| Logistic Regression | 0.9214 | 0.9934 | 0.9222 | 0.9214 | 0.9216 | 0.9050 |
+| Decision Tree | 0.8920 | 0.9334 | 0.8917 | 0.8920 | 0.8916 | 0.8696 |
+| K-Nearest Neighbors (KNN) | 0.9166 | 0.9812 | 0.9174 | 0.9166 | 0.9168 | 0.8992 |
+| Naive Bayes | 0.7639 | 0.9644 | 0.7654 | 0.7639 | 0.7615 | 0.7154 |
+| Random Forest | 0.9203 | 0.9915 | 0.9205 | 0.9203 | 0.9203 | 0.9036 |
 
 
 
 ## Observations
 
-ML Model	Observation
-Logistic Regression	Achieved the highest overall accuracy and best overall performance.
-Decision Tree	Good performance but lower than Logistic Regression and KNN.
-K-Nearest Neighbors (KNN)	Very good performance, close to Logistic Regression.
-Naive Bayes	Lowest performance among all evaluated models.
-Random Forest	Excellent performance, very close to Logistic Regression.
-Overall Winner	Logistic Regression (Accuracy: 92.14%)
+| ML Model | Observation |
+|----------|-------------|
+| Logistic Regression | Achieved the highest overall accuracy and best overall performance. |
+| Decision Tree | Good performance but lower than Logistic Regression and KNN. |
+| K-Nearest Neighbors (KNN) | Very good performance, close to Logistic Regression. |
+| Naive Bayes | Lowest performance among all evaluated models. |
+| Random Forest | Excellent performance, very close to Logistic Regression. |
+| **Overall Winner** | **Logistic Regression (Accuracy: 92.14%)** |
 
 
 ## Project Structure
